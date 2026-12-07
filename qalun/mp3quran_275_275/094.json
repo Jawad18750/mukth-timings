@@ -1,0 +1,323 @@
+{
+  "reciter": "mp3quran_275_275",
+  "surah": 94,
+  "detected_surah": 94,
+  "surah_mismatch": false,
+  "surahs_present": [
+    94
+  ],
+  "alternate_source": false,
+  "chunk_window": 10.5,
+  "segments": [
+    {
+      "segment": 1,
+      "time_from": 0.32,
+      "time_to": 2.8,
+      "ref_from": "",
+      "ref_to": "",
+      "matched_text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيم",
+      "confidence": 0.962,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": "Basmala",
+      "error": null,
+      "words": [
+        {
+          "word": "بِسْمِ",
+          "location": "0:0:1",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "ٱللَّهِ",
+          "location": "0:0:2",
+          "start": 0.48,
+          "end": 0.72
+        },
+        {
+          "word": "ٱلرَّحْمَٰنِ",
+          "location": "0:0:3",
+          "start": 0.8,
+          "end": 1.84
+        },
+        {
+          "word": "ٱلرَّحِيم",
+          "location": "0:0:4",
+          "start": 1.84,
+          "end": 2.48
+        }
+      ]
+    },
+    {
+      "segment": 2,
+      "time_from": 3.04,
+      "time_to": 7.28,
+      "ref_from": "94:1:1",
+      "ref_to": "94:2:2",
+      "matched_text": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ وَوَضَعْنَا عَنكَ",
+      "confidence": 0.962,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "word": "أَلَمْ",
+          "location": "94:1:1",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "word": "نَشْرَحْ",
+          "location": "94:1:2",
+          "start": 0.64,
+          "end": 1.52
+        },
+        {
+          "word": "لَكَ",
+          "location": "94:1:3",
+          "start": 1.52,
+          "end": 1.84
+        },
+        {
+          "word": "صَدْرَكَ",
+          "location": "94:1:4",
+          "start": 2.08,
+          "end": 2.8
+        },
+        {
+          "word": "وَوَضَعْنَا",
+          "location": "94:1:5",
+          "start": 2.8,
+          "end": 4.08
+        },
+        {
+          "word": "عَنكَ",
+          "location": "94:2:1",
+          "start": 4.08,
+          "end": 4.72
+        }
+      ]
+    },
+    {
+      "segment": 3,
+      "time_from": 8.273,
+      "time_to": 9.073,
+      "ref_from": "94:2:2",
+      "ref_to": "94:2:3",
+      "matched_text": "عَنكَ وِزْرَكَ",
+      "confidence": 0.556,
+      "has_missing_words": true,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "word": "عَنكَ",
+          "location": "94:2:2",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "word": "وِزْرَكَ",
+          "location": "94:2:3",
+          "start": 0.64,
+          "end": 1.36
+        }
+      ]
+    },
+    {
+      "ref_from": "94:3:1",
+      "ref_to": "94:3:1",
+      "time_from": 8.813,
+      "time_to": 12.046,
+      "confidence": 0.253,
+      "matched_text": "اَ۬لذِے",
+      "filled_gap": true,
+      "fill_check": "verified",
+      "fill_offset": 0.1,
+      "words": [
+        {
+          "word": "اَ۬لذِے",
+          "location": "94:3:1",
+          "start": 0.88,
+          "end": 1.12
+        }
+      ]
+    },
+    {
+      "segment": 4,
+      "time_from": 11.226,
+      "time_to": 15.066,
+      "ref_from": "94:3:2",
+      "ref_to": "94:4:3",
+      "matched_text": "أَنقَضَ ظَهْرَكَ وَرَفَعْنَا لَكَ ذِكْرَكَۖ",
+      "confidence": 0.92,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "word": "أَنقَضَ",
+          "location": "94:3:2",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "word": "ظَهْرَكَ",
+          "location": "94:3:3",
+          "start": 0.8,
+          "end": 1.44
+        },
+        {
+          "word": "وَرَفَعْنَا",
+          "location": "94:4:1",
+          "start": 1.44,
+          "end": 2.56
+        },
+        {
+          "word": "لَكَ",
+          "location": "94:4:2",
+          "start": 2.56,
+          "end": 2.88
+        },
+        {
+          "word": "ذِكْرَكَۖ",
+          "location": "94:4:3",
+          "start": 3.28,
+          "end": 4.0
+        }
+      ]
+    },
+    {
+      "segment": 5,
+      "time_from": 15.757,
+      "time_to": 17.597,
+      "ref_from": "",
+      "ref_to": "",
+      "matched_text": "",
+      "confidence": 0.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": "Low confidence (0%)",
+      "words": []
+    },
+    {
+      "segment": 6,
+      "time_from": 17.812,
+      "time_to": 24.132,
+      "ref_from": "94:5:1",
+      "ref_to": "94:6:4",
+      "matched_text": "فَإِنَّ مَعَ اَ۬لْعُسْرِ يُسْراً إِنَّ مَعَ اَ۬لْعُسْرِ يُسْراٗۖ",
+      "confidence": 0.943,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "word": "فَإِنَّ",
+          "location": "94:5:1",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "مَعَ",
+          "location": "94:5:2",
+          "start": 0.96,
+          "end": 1.36
+        },
+        {
+          "word": "اَ۬لْعُسْرِ",
+          "location": "94:5:3",
+          "start": 1.44,
+          "end": 2.16
+        },
+        {
+          "word": "يُسْراً",
+          "location": "94:5:4",
+          "start": 2.16,
+          "end": 3.2
+        },
+        {
+          "word": "إِنَّ",
+          "location": "94:6:1",
+          "start": 3.2,
+          "end": 3.52
+        },
+        {
+          "word": "مَعَ",
+          "location": "94:6:2",
+          "start": 4.16,
+          "end": 4.56
+        },
+        {
+          "word": "اَ۬لْعُسْرِ",
+          "location": "94:6:3",
+          "start": 4.64,
+          "end": 5.44
+        },
+        {
+          "word": "يُسْراٗۖ",
+          "location": "94:6:4",
+          "start": 5.44,
+          "end": 6.48
+        }
+      ]
+    },
+    {
+      "segment": 7,
+      "time_from": 26.128,
+      "time_to": 31.888,
+      "ref_from": "94:7:1",
+      "ref_to": "94:8:3",
+      "matched_text": "فَإِذَا فَرَغْتَ فَانصَبْ وَإِلَىٰ رَبِّكَ فَارْغَبۖ",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "word": "فَإِذَا",
+          "location": "94:7:1",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "فَرَغْتَ",
+          "location": "94:7:2",
+          "start": 0.56,
+          "end": 1.6
+        },
+        {
+          "word": "فَانصَبْ",
+          "location": "94:7:3",
+          "start": 1.6,
+          "end": 3.2
+        },
+        {
+          "word": "وَإِلَىٰ",
+          "location": "94:8:1",
+          "start": 3.2,
+          "end": 3.92
+        },
+        {
+          "word": "رَبِّكَ",
+          "location": "94:8:2",
+          "start": 3.92,
+          "end": 4.88
+        },
+        {
+          "word": "فَارْغَبۖ",
+          "location": "94:8:3",
+          "start": 4.88,
+          "end": 5.68
+        }
+      ]
+    }
+  ],
+  "gap_filled_words": 1
+}
