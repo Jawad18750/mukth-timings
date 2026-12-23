@@ -25,7 +25,41 @@
       "likely_opening": true
     },
     {
-      "segment": 2,
+      "time_from": 4.32,
+      "time_to": 6.96,
+      "ref_from": "101:1:1",
+      "ref_to": "101:1:3",
+      "matched_text": "اِ۬لْقَارِعَةُ مَا اَ۬لْقَارِعَةُۖ",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "recovered_head": true,
+      "words": [
+        {
+          "word": "اِ۬لْقَارِعَةُ",
+          "location": "101:1:1",
+          "start": 0.0,
+          "end": 1.04
+        },
+        {
+          "word": "مَا",
+          "location": "101:1:2",
+          "start": 1.28,
+          "end": 1.36
+        },
+        {
+          "word": "اَ۬لْقَارِعَةُۖ",
+          "location": "101:1:3",
+          "start": 1.6,
+          "end": 2.64
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "segment": 3,
       "time_from": 8.21,
       "time_to": 11.41,
       "ref_from": "101:2:1",
@@ -64,7 +98,7 @@
       ]
     },
     {
-      "segment": 3,
+      "segment": 4,
       "time_from": 12.898,
       "time_to": 15.378,
       "ref_from": "101:3:1",
@@ -97,7 +131,7 @@
       ]
     },
     {
-      "segment": 4,
+      "segment": 5,
       "time_from": 16.186,
       "time_to": 24.266,
       "ref_from": "101:3:4",
@@ -148,7 +182,7 @@
       ]
     },
     {
-      "segment": 5,
+      "segment": 6,
       "time_from": 26.374,
       "time_to": 31.614,
       "ref_from": "101:5:1",
@@ -187,7 +221,7 @@
       ]
     },
     {
-      "segment": 6,
+      "segment": 7,
       "time_from": 31.654,
       "time_to": 35.174,
       "ref_from": "101:6:1",
@@ -226,7 +260,7 @@
       ]
     },
     {
-      "segment": 7,
+      "segment": 8,
       "time_from": 36.541,
       "time_to": 41.461,
       "ref_from": "101:7:1",
@@ -265,7 +299,7 @@
       ]
     },
     {
-      "segment": 8,
+      "segment": 9,
       "time_from": 41.501,
       "time_to": 45.421,
       "ref_from": "101:8:1",
@@ -292,7 +326,7 @@
       ]
     },
     {
-      "segment": 9,
+      "segment": 10,
       "time_from": 46.769,
       "time_to": 50.369,
       "ref_from": "101:9:1",
@@ -331,7 +365,7 @@
       ]
     },
     {
-      "segment": 10,
+      "segment": 11,
       "time_from": 50.769,
       "time_to": 53.089,
       "ref_from": "101:10:1",
@@ -357,5 +391,6 @@
         }
       ]
     }
-  ]
+  ],
+  "recovered_head_words": 3
 }

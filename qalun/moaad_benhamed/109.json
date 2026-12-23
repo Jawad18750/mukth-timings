@@ -25,7 +25,41 @@
       "likely_opening": true
     },
     {
-      "segment": 2,
+      "time_from": 4.24,
+      "time_to": 7.28,
+      "ref_from": "109:1:1",
+      "ref_to": "109:1:3",
+      "matched_text": "قُلْ يَٰأَيُّهَا اَ۬لْكَٰفِرُونَ",
+      "confidence": 0.933,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "recovered_head": true,
+      "words": [
+        {
+          "word": "قُلْ",
+          "location": "109:1:1",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "word": "يَٰأَيُّهَا",
+          "location": "109:1:2",
+          "start": 0.96,
+          "end": 1.68
+        },
+        {
+          "word": "اَ۬لْكَٰفِرُونَ",
+          "location": "109:1:3",
+          "start": 1.84,
+          "end": 3.04
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "segment": 3,
       "time_from": 7.68,
       "time_to": 10.96,
       "ref_from": "109:2:1",
@@ -70,7 +104,7 @@
       ]
     },
     {
-      "segment": 3,
+      "segment": 4,
       "time_from": 12.905,
       "time_to": 16.105,
       "ref_from": "109:3:2",
@@ -109,7 +143,7 @@
       ]
     },
     {
-      "segment": 4,
+      "segment": 5,
       "time_from": 17.369,
       "time_to": 21.209,
       "ref_from": "109:4:1",
@@ -173,7 +207,7 @@
       ]
     },
     {
-      "segment": 5,
+      "segment": 7,
       "time_from": 21.369,
       "time_to": 27.289,
       "ref_from": "109:5:2",
@@ -212,7 +246,7 @@
       ]
     },
     {
-      "segment": 6,
+      "segment": 8,
       "time_from": 28.484,
       "time_to": 31.524,
       "ref_from": "109:6:1",
@@ -251,5 +285,6 @@
       ]
     }
   ],
-  "gap_filled_words": 1
+  "gap_filled_words": 1,
+  "recovered_head_words": 3
 }

@@ -25,7 +25,47 @@
       "likely_opening": true
     },
     {
-      "segment": 2,
+      "time_from": 4.02,
+      "time_to": 7.38,
+      "ref_from": "114:1:1",
+      "ref_to": "114:1:4",
+      "matched_text": "قُلْ أَعُوذُ بِرَبِّ اِ۬لنَّاسِ",
+      "confidence": 0.923,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "recovered_head": true,
+      "words": [
+        {
+          "word": "قُلْ",
+          "location": "114:1:1",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "word": "أَعُوذُ",
+          "location": "114:1:2",
+          "start": 0.56,
+          "end": 1.2
+        },
+        {
+          "word": "بِرَبِّ",
+          "location": "114:1:3",
+          "start": 1.44,
+          "end": 2.0
+        },
+        {
+          "word": "اِ۬لنَّاسِ",
+          "location": "114:1:4",
+          "start": 3.28,
+          "end": 3.36
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "segment": 3,
       "time_from": 8.9,
       "time_to": 10.62,
       "ref_from": "114:2:1",
@@ -52,7 +92,7 @@
       ]
     },
     {
-      "segment": 3,
+      "segment": 4,
       "time_from": 10.9,
       "time_to": 13.26,
       "ref_from": "114:3:1",
@@ -79,7 +119,7 @@
       ]
     },
     {
-      "segment": 4,
+      "segment": 5,
       "time_from": 13.62,
       "time_to": 16.9,
       "ref_from": "114:4:1",
@@ -112,7 +152,7 @@
       ]
     },
     {
-      "segment": 5,
+      "segment": 6,
       "time_from": 17.627,
       "time_to": 20.427,
       "ref_from": "114:3:1",
@@ -126,7 +166,7 @@
       "words": []
     },
     {
-      "segment": 6,
+      "segment": 7,
       "time_from": 20.506,
       "time_to": 20.586,
       "ref_from": "114:4:2",
@@ -140,7 +180,7 @@
       "words": []
     },
     {
-      "segment": 7,
+      "segment": 8,
       "time_from": 22.462,
       "time_to": 27.338,
       "ref_from": "114:4:1",
@@ -161,7 +201,7 @@
       ]
     },
     {
-      "segment": 8,
+      "segment": 9,
       "time_from": 28.129,
       "time_to": 32.489,
       "ref_from": "114:5:1",
@@ -206,7 +246,7 @@
       ]
     },
     {
-      "segment": 9,
+      "segment": 10,
       "time_from": 32.769,
       "time_to": 35.169,
       "ref_from": "114:6:1",
@@ -233,7 +273,7 @@
       ]
     },
     {
-      "segment": 10,
+      "segment": 11,
       "time_from": 36.104,
       "time_to": 38.264,
       "ref_from": "114:6:3",
@@ -253,5 +293,6 @@
         }
       ]
     }
-  ]
+  ],
+  "recovered_head_words": 4
 }

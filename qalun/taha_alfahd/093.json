@@ -70,7 +70,29 @@
       ]
     },
     {
-      "segment": 3,
+      "time_from": 5.12,
+      "time_to": 5.92,
+      "ref_from": "93:1:1",
+      "ref_to": "93:1:1",
+      "matched_text": "وَالضُّحَىٰ",
+      "confidence": 0.909,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "recovered_head": true,
+      "words": [
+        {
+          "word": "وَالضُّحَىٰ",
+          "location": "93:1:1",
+          "start": 0.0,
+          "end": 0.8
+        }
+      ],
+      "segment": 3
+    },
+    {
+      "segment": 4,
       "time_from": 7.143,
       "time_to": 10.103,
       "ref_from": "93:2:1",
@@ -103,7 +125,7 @@
       ]
     },
     {
-      "segment": 4,
+      "segment": 5,
       "time_from": 10.423,
       "time_to": 14.423,
       "ref_from": "93:3:1",
@@ -142,7 +164,7 @@
       ]
     },
     {
-      "segment": 5,
+      "segment": 6,
       "time_from": 15.256,
       "time_to": 20.216,
       "ref_from": "93:4:1",
@@ -187,7 +209,7 @@
       ]
     },
     {
-      "segment": 6,
+      "segment": 7,
       "time_from": 20.993,
       "time_to": 25.473,
       "ref_from": "93:5:1",
@@ -226,7 +248,7 @@
       ]
     },
     {
-      "segment": 7,
+      "segment": 8,
       "time_from": 26.343,
       "time_to": 30.903,
       "ref_from": "93:6:1",
@@ -265,7 +287,7 @@
       ]
     },
     {
-      "segment": 8,
+      "segment": 9,
       "time_from": 31.791,
       "time_to": 38.351,
       "ref_from": "93:7:1",
@@ -298,7 +320,7 @@
       ]
     },
     {
-      "segment": 9,
+      "segment": 10,
       "time_from": 38.505,
       "time_to": 44.825,
       "ref_from": "93:8:1",
@@ -331,7 +353,7 @@
       ]
     },
     {
-      "segment": 10,
+      "segment": 11,
       "time_from": 44.938,
       "time_to": 49.178,
       "ref_from": "93:9:1",
@@ -370,7 +392,7 @@
       ]
     },
     {
-      "segment": 11,
+      "segment": 12,
       "time_from": 50.051,
       "time_to": 54.851,
       "ref_from": "93:10:1",
@@ -409,7 +431,7 @@
       ]
     },
     {
-      "segment": 12,
+      "segment": 13,
       "time_from": 55.766,
       "time_to": 60.886,
       "ref_from": "93:11:1",
@@ -447,5 +469,6 @@
         }
       ]
     }
-  ]
+  ],
+  "recovered_head_words": 1
 }

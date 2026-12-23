@@ -25,7 +25,35 @@
       "likely_opening": true
     },
     {
-      "segment": 2,
+      "time_from": 4.2,
+      "time_to": 6.44,
+      "ref_from": "106:1:1",
+      "ref_to": "106:1:2",
+      "matched_text": "لِإِيلَٰفِ قُرَيْشٍ",
+      "confidence": 0.947,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "recovered_head": true,
+      "words": [
+        {
+          "word": "لِإِيلَٰفِ",
+          "location": "106:1:1",
+          "start": 0.0,
+          "end": 1.2
+        },
+        {
+          "word": "قُرَيْشٍ",
+          "location": "106:1:2",
+          "start": 1.36,
+          "end": 2.24
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "segment": 3,
       "time_from": 8.005,
       "time_to": 13.604,
       "ref_from": "106:2:1",
@@ -64,7 +92,7 @@
       ]
     },
     {
-      "segment": 3,
+      "segment": 4,
       "time_from": 15.285,
       "time_to": 18.725,
       "ref_from": "106:3:1",
@@ -103,7 +131,7 @@
       ]
     },
     {
-      "segment": 4,
+      "segment": 5,
       "time_from": 19.626,
       "time_to": 30.222,
       "ref_from": "106:4:1",
@@ -159,5 +187,6 @@
         }
       ]
     }
-  ]
+  ],
+  "recovered_head_words": 2
 }

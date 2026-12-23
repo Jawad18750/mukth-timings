@@ -49,7 +49,35 @@
       ]
     },
     {
-      "segment": 2,
+      "time_from": 2.32,
+      "time_to": 4.4,
+      "ref_from": "78:1:2",
+      "ref_to": "78:1:3",
+      "matched_text": "عَمَّ يَتَسَآءَلُونَ",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "recovered_head": true,
+      "words": [
+        {
+          "word": "عَمَّ",
+          "location": "78:1:2",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "يَتَسَآءَلُونَ",
+          "location": "78:1:3",
+          "start": 0.64,
+          "end": 2.08
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "segment": 3,
       "time_from": 4.86,
       "time_to": 6.26,
       "ref_from": "78:2:1",
@@ -82,7 +110,7 @@
       ]
     },
     {
-      "segment": 3,
+      "segment": 4,
       "time_from": 6.46,
       "time_to": 14.46,
       "ref_from": "78:3:1",
@@ -187,7 +215,7 @@
       ]
     },
     {
-      "segment": 4,
+      "segment": 5,
       "time_from": 14.6,
       "time_to": 16.44,
       "ref_from": "78:8:1",
@@ -214,7 +242,7 @@
       ]
     },
     {
-      "segment": 5,
+      "segment": 6,
       "time_from": 16.478,
       "time_to": 24.638,
       "ref_from": "78:9:1",
@@ -307,7 +335,7 @@
       ]
     },
     {
-      "segment": 6,
+      "segment": 7,
       "time_from": 24.776,
       "time_to": 33.576,
       "ref_from": "78:13:1",
@@ -394,7 +422,7 @@
       ]
     },
     {
-      "segment": 7,
+      "segment": 8,
       "time_from": 33.76,
       "time_to": 40.8,
       "ref_from": "78:16:1",
@@ -487,7 +515,7 @@
       ]
     },
     {
-      "segment": 8,
+      "segment": 9,
       "time_from": 40.862,
       "time_to": 50.942,
       "ref_from": "78:19:1",
@@ -586,7 +614,7 @@
       ]
     },
     {
-      "segment": 9,
+      "segment": 10,
       "time_from": 51.082,
       "time_to": 53.162,
       "ref_from": "78:23:1",
@@ -619,7 +647,7 @@
       ]
     },
     {
-      "segment": 10,
+      "segment": 11,
       "time_from": 53.212,
       "time_to": 62.651,
       "ref_from": "78:24:1",
@@ -730,7 +758,7 @@
       ]
     },
     {
-      "segment": 11,
+      "segment": 12,
       "time_from": 62.738,
       "time_to": 65.138,
       "ref_from": "78:28:1",
@@ -763,7 +791,7 @@
       ]
     },
     {
-      "segment": 12,
+      "segment": 13,
       "time_from": 65.278,
       "time_to": 67.758,
       "ref_from": "78:29:1",
@@ -802,7 +830,7 @@
       ]
     },
     {
-      "segment": 13,
+      "segment": 14,
       "time_from": 67.874,
       "time_to": 72.835,
       "ref_from": "78:30:1",
@@ -865,7 +893,7 @@
       ]
     },
     {
-      "segment": 14,
+      "segment": 15,
       "time_from": 73.084,
       "time_to": 74.884,
       "ref_from": "78:32:1",
@@ -892,7 +920,7 @@
       ]
     },
     {
-      "segment": 15,
+      "segment": 16,
       "time_from": 74.924,
       "time_to": 78.284,
       "ref_from": "78:33:1",
@@ -931,7 +959,7 @@
       ]
     },
     {
-      "segment": 16,
+      "segment": 17,
       "time_from": 78.484,
       "time_to": 81.644,
       "ref_from": "78:35:1",
@@ -982,7 +1010,7 @@
       ]
     },
     {
-      "segment": 17,
+      "segment": 18,
       "time_from": 81.764,
       "time_to": 85.044,
       "ref_from": "78:36:1",
@@ -1027,7 +1055,7 @@
       ]
     },
     {
-      "segment": 18,
+      "segment": 19,
       "time_from": 85.249,
       "time_to": 90.289,
       "ref_from": "78:37:1",
@@ -1102,7 +1130,7 @@
       ]
     },
     {
-      "segment": 19,
+      "segment": 20,
       "time_from": 90.253,
       "time_to": 97.133,
       "ref_from": "78:38:1",
@@ -1201,7 +1229,7 @@
       ]
     },
     {
-      "segment": 20,
+      "segment": 21,
       "time_from": 97.146,
       "time_to": 101.946,
       "ref_from": "78:39:1",
@@ -1270,7 +1298,7 @@
       ]
     },
     {
-      "segment": 21,
+      "segment": 22,
       "time_from": 102.046,
       "time_to": 111.086,
       "ref_from": "78:40:1",
@@ -1374,5 +1402,6 @@
         }
       ]
     }
-  ]
+  ],
+  "recovered_head_words": 2
 }

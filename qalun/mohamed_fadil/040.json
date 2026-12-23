@@ -25,7 +25,65 @@
       "likely_opening": true
     },
     {
-      "segment": 2,
+      "time_from": 5.64,
+      "time_to": 15.56,
+      "ref_from": "40:1:2",
+      "ref_to": "40:1:8",
+      "matched_text": "حَمِٓۖ تَنزِيلُ اُ۬لْكِتَٰبِ مِنَ اَ۬للَّهِ اِ۬لْعَزِيزِ اِ۬لْعَلِيمِ",
+      "confidence": 0.984,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "recovered_head": true,
+      "words": [
+        {
+          "word": "حَمِٓۖ",
+          "location": "40:1:2",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "تَنزِيلُ",
+          "location": "40:1:3",
+          "start": 5.2,
+          "end": 6.24
+        },
+        {
+          "word": "اُ۬لْكِتَٰبِ",
+          "location": "40:1:4",
+          "start": 6.24,
+          "end": 7.04
+        },
+        {
+          "word": "مِنَ",
+          "location": "40:1:5",
+          "start": 7.12,
+          "end": 7.36
+        },
+        {
+          "word": "اَ۬للَّهِ",
+          "location": "40:1:6",
+          "start": 7.52,
+          "end": 7.6
+        },
+        {
+          "word": "اِ۬لْعَزِيزِ",
+          "location": "40:1:7",
+          "start": 8.16,
+          "end": 9.04
+        },
+        {
+          "word": "اِ۬لْعَلِيمِ",
+          "location": "40:1:8",
+          "start": 9.2,
+          "end": 9.92
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "segment": 3,
       "time_from": 5.8,
       "time_to": 18.12,
       "ref_from": "",
@@ -39,7 +97,7 @@
       "words": []
     },
     {
-      "segment": 3,
+      "segment": 4,
       "time_from": 18.19,
       "time_to": 30.91,
       "ref_from": "40:2:1",
@@ -138,7 +196,7 @@
       ]
     },
     {
-      "segment": 4,
+      "segment": 5,
       "time_from": 32.545,
       "time_to": 41.265,
       "ref_from": "40:3:1",
@@ -231,7 +289,7 @@
       ]
     },
     {
-      "segment": 5,
+      "segment": 6,
       "time_from": 44.68,
       "time_to": 58.28,
       "ref_from": "40:4:1",
@@ -318,7 +376,7 @@
       ]
     },
     {
-      "segment": 6,
+      "segment": 7,
       "time_from": 59.405,
       "time_to": 67.485,
       "ref_from": "40:4:13",
@@ -387,7 +445,7 @@
       ]
     },
     {
-      "segment": 7,
+      "segment": 8,
       "time_from": 69.011,
       "time_to": 77.891,
       "ref_from": "40:5:1",
@@ -462,7 +520,7 @@
       ]
     },
     {
-      "segment": 8,
+      "segment": 9,
       "time_from": 80.11,
       "time_to": 94.51,
       "ref_from": "40:6:1",
@@ -585,7 +643,7 @@
       ]
     },
     {
-      "segment": 9,
+      "segment": 10,
       "time_from": 96.03,
       "time_to": 108.27,
       "ref_from": "40:6:14",
@@ -654,7 +712,7 @@
       ]
     },
     {
-      "segment": 10,
+      "segment": 11,
       "time_from": 110.83,
       "time_to": 128.35,
       "ref_from": "40:7:1",
@@ -765,7 +823,7 @@
       ]
     },
     {
-      "segment": 11,
+      "segment": 12,
       "time_from": 130.74,
       "time_to": 143.7,
       "ref_from": "40:8:1",
@@ -852,7 +910,7 @@
       ]
     },
     {
-      "segment": 12,
+      "segment": 13,
       "time_from": 146.39,
       "time_to": 159.03,
       "ref_from": "40:9:2",
@@ -1048,7 +1106,7 @@
       ]
     },
     {
-      "segment": 13,
+      "segment": 15,
       "time_from": 161.71,
       "time_to": 175.79,
       "ref_from": "",
@@ -1062,7 +1120,7 @@
       "words": []
     },
     {
-      "segment": 14,
+      "segment": 16,
       "time_from": 175.96,
       "time_to": 189.88,
       "ref_from": "40:11:1",
@@ -1213,7 +1271,7 @@
       ]
     },
     {
-      "segment": 15,
+      "segment": 18,
       "time_from": 192.55,
       "time_to": 206.47,
       "ref_from": "40:12:1",
@@ -1312,7 +1370,7 @@
       ]
     },
     {
-      "segment": 16,
+      "segment": 19,
       "time_from": 208.46,
       "time_to": 214.38,
       "ref_from": "40:13:1",
@@ -1375,7 +1433,7 @@
       ]
     },
     {
-      "segment": 17,
+      "segment": 20,
       "time_from": 217.03,
       "time_to": 230.31,
       "ref_from": "40:14:1",
@@ -1486,7 +1544,7 @@
       ]
     },
     {
-      "segment": 18,
+      "segment": 21,
       "time_from": 232.32,
       "time_to": 236.36,
       "ref_from": "40:15:1",
@@ -1519,7 +1577,7 @@
       ]
     },
     {
-      "segment": 19,
+      "segment": 22,
       "time_from": 237.36,
       "time_to": 241.04,
       "ref_from": "40:15:4",
@@ -1570,7 +1628,7 @@
       ]
     },
     {
-      "segment": 20,
+      "segment": 23,
       "time_from": 242.753,
       "time_to": 245.513,
       "ref_from": "40:15:10",
@@ -1603,7 +1661,7 @@
       ]
     },
     {
-      "segment": 21,
+      "segment": 24,
       "time_from": 246.513,
       "time_to": 249.633,
       "ref_from": "40:15:13",
@@ -1636,7 +1694,7 @@
       ]
     },
     {
-      "segment": 22,
+      "segment": 25,
       "time_from": 252.81,
       "time_to": 260.13,
       "ref_from": "40:16:1",
@@ -1705,7 +1763,7 @@
       ]
     },
     {
-      "segment": 23,
+      "segment": 26,
       "time_from": 260.97,
       "time_to": 264.33,
       "ref_from": "40:16:10",
@@ -1775,7 +1833,7 @@
       ]
     },
     {
-      "segment": 24,
+      "segment": 28,
       "time_from": 268.37,
       "time_to": 276.61,
       "ref_from": "40:17:4",
@@ -1820,7 +1878,7 @@
       ]
     },
     {
-      "segment": 25,
+      "segment": 29,
       "time_from": 276.625,
       "time_to": 285.185,
       "ref_from": "40:18:1",
@@ -1877,7 +1935,7 @@
       ]
     },
     {
-      "segment": 26,
+      "segment": 30,
       "time_from": 286.777,
       "time_to": 293.257,
       "ref_from": "40:19:1",
@@ -1928,7 +1986,7 @@
       ]
     },
     {
-      "segment": 27,
+      "segment": 31,
       "time_from": 293.737,
       "time_to": 303.337,
       "ref_from": "40:20:1",
@@ -2003,7 +2061,7 @@
       ]
     },
     {
-      "segment": 28,
+      "segment": 32,
       "time_from": 305.08,
       "time_to": 309.08,
       "ref_from": "40:20:11",
@@ -2048,7 +2106,7 @@
       ]
     },
     {
-      "segment": 29,
+      "segment": 33,
       "time_from": 312.565,
       "time_to": 322.005,
       "ref_from": "40:21:2",
@@ -2135,7 +2193,7 @@
       ]
     },
     {
-      "segment": 30,
+      "segment": 34,
       "time_from": 323.428,
       "time_to": 338.868,
       "ref_from": "40:21:14",
@@ -2258,7 +2316,7 @@
       ]
     },
     {
-      "segment": 31,
+      "segment": 35,
       "time_from": 341.25,
       "time_to": 352.25,
       "ref_from": "40:22:1",
@@ -2327,7 +2385,7 @@
       ]
     },
     {
-      "segment": 32,
+      "segment": 36,
       "time_from": 353.41,
       "time_to": 359.17,
       "ref_from": "40:22:10",
@@ -2366,7 +2424,7 @@
       ]
     },
     {
-      "segment": 33,
+      "segment": 37,
       "time_from": 361.02,
       "time_to": 368.74,
       "ref_from": "40:23:1",
@@ -2417,7 +2475,7 @@
       ]
     },
     {
-      "segment": 34,
+      "segment": 38,
       "time_from": 369.66,
       "time_to": 377.66,
       "ref_from": "40:24:1",
@@ -2474,7 +2532,7 @@
       ]
     },
     {
-      "segment": 35,
+      "segment": 39,
       "time_from": 380.42,
       "time_to": 397.3,
       "ref_from": "40:25:1",
@@ -2567,7 +2625,7 @@
       ]
     },
     {
-      "segment": 36,
+      "segment": 40,
       "time_from": 399.65,
       "time_to": 404.53,
       "ref_from": "40:25:14",
@@ -2618,7 +2676,7 @@
       ]
     },
     {
-      "segment": 37,
+      "segment": 41,
       "time_from": 406.705,
       "time_to": 420.945,
       "ref_from": "40:26:1",
@@ -2735,7 +2793,7 @@
       ]
     },
     {
-      "segment": 38,
+      "segment": 42,
       "time_from": 423.7,
       "time_to": 435.38,
       "ref_from": "40:27:1",
@@ -2847,7 +2905,7 @@
       ]
     },
     {
-      "segment": 39,
+      "segment": 44,
       "time_from": 438.08,
       "time_to": 451.68,
       "ref_from": "40:28:2",
@@ -2952,7 +3010,7 @@
       ]
     },
     {
-      "segment": 40,
+      "segment": 45,
       "time_from": 452.376,
       "time_to": 460.536,
       "ref_from": "40:28:17",
@@ -3015,7 +3073,7 @@
       ]
     },
     {
-      "segment": 41,
+      "segment": 46,
       "time_from": 466.16,
       "time_to": 474.64,
       "ref_from": "",
@@ -3029,7 +3087,7 @@
       "words": []
     },
     {
-      "segment": 42,
+      "segment": 47,
       "time_from": 476.91,
       "time_to": 485.87,
       "ref_from": "40:28:32",
@@ -3092,7 +3150,7 @@
       ]
     },
     {
-      "segment": 43,
+      "segment": 48,
       "time_from": 486.12,
       "time_to": 497.0,
       "ref_from": "40:29:1",
@@ -3204,7 +3262,7 @@
       ]
     },
     {
-      "segment": 44,
+      "segment": 50,
       "time_from": 499.921,
       "time_to": 508.081,
       "ref_from": "40:29:15",
@@ -3291,7 +3349,7 @@
       ]
     },
     {
-      "segment": 45,
+      "segment": 51,
       "time_from": 510.57,
       "time_to": 519.69,
       "ref_from": "40:30:2",
@@ -3366,7 +3424,7 @@
       ]
     },
     {
-      "segment": 46,
+      "segment": 52,
       "time_from": 522.15,
       "time_to": 529.75,
       "ref_from": "40:31:1",
@@ -3435,7 +3493,7 @@
       ]
     },
     {
-      "segment": 47,
+      "segment": 53,
       "time_from": 531.83,
       "time_to": 535.19,
       "ref_from": "40:31:10",
@@ -3480,7 +3538,7 @@
       ]
     },
     {
-      "segment": 48,
+      "segment": 54,
       "time_from": 537.697,
       "time_to": 544.977,
       "ref_from": "40:32:1",
@@ -3531,7 +3589,7 @@
       ]
     },
     {
-      "segment": 49,
+      "segment": 55,
       "time_from": 545.778,
       "time_to": 552.658,
       "ref_from": "40:33:1",
@@ -3600,7 +3658,7 @@
       ]
     },
     {
-      "segment": 50,
+      "segment": 56,
       "time_from": 554.305,
       "time_to": 559.505,
       "ref_from": "40:33:10",
@@ -3657,7 +3715,7 @@
       ]
     },
     {
-      "segment": 51,
+      "segment": 57,
       "time_from": 561.58,
       "time_to": 567.66,
       "ref_from": "40:34:1",
@@ -3739,7 +3797,7 @@
       ]
     },
     {
-      "segment": 52,
+      "segment": 59,
       "time_from": 569.855,
       "time_to": 592.35,
       "ref_from": "40:34:10",
@@ -3880,7 +3938,7 @@
       ]
     },
     {
-      "segment": 53,
+      "segment": 60,
       "time_from": 594.505,
       "time_to": 608.265,
       "ref_from": "40:35:1",
@@ -3985,7 +4043,7 @@
       ]
     },
     {
-      "segment": 54,
+      "segment": 61,
       "time_from": 609.549,
       "time_to": 616.509,
       "ref_from": "40:35:16",
@@ -4048,7 +4106,7 @@
       ]
     },
     {
-      "segment": 55,
+      "segment": 62,
       "time_from": 619.52,
       "time_to": 626.0,
       "ref_from": "40:36:1",
@@ -4117,7 +4175,7 @@
       ]
     },
     {
-      "segment": 56,
+      "segment": 63,
       "time_from": 628.26,
       "time_to": 637.78,
       "ref_from": "40:37:1",
@@ -4186,7 +4244,7 @@
       ]
     },
     {
-      "segment": 57,
+      "segment": 64,
       "time_from": 639.026,
       "time_to": 652.626,
       "ref_from": "40:37:10",
@@ -4285,7 +4343,7 @@
       ]
     },
     {
-      "segment": 58,
+      "segment": 65,
       "time_from": 654.42,
       "time_to": 661.06,
       "ref_from": "40:38:1",
@@ -4348,7 +4406,7 @@
       ]
     },
     {
-      "segment": 59,
+      "segment": 66,
       "time_from": 663.365,
       "time_to": 675.125,
       "ref_from": "40:39:1",
@@ -4429,7 +4487,7 @@
       ]
     },
     {
-      "segment": 60,
+      "segment": 67,
       "time_from": 677.45,
       "time_to": 682.97,
       "ref_from": "40:40:1",
@@ -4486,7 +4544,7 @@
       ]
     },
     {
-      "segment": 61,
+      "segment": 68,
       "time_from": 684.199,
       "time_to": 708.94,
       "ref_from": "40:40:8",
@@ -4597,7 +4655,7 @@
       ]
     },
     {
-      "segment": 62,
+      "segment": 69,
       "time_from": 712.85,
       "time_to": 720.69,
       "ref_from": "40:41:2",
@@ -4666,7 +4724,7 @@
       ]
     },
     {
-      "segment": 63,
+      "segment": 70,
       "time_from": 722.65,
       "time_to": 734.49,
       "ref_from": "40:42:1",
@@ -4771,7 +4829,7 @@
       ]
     },
     {
-      "segment": 64,
+      "segment": 71,
       "time_from": 737.35,
       "time_to": 749.59,
       "ref_from": "40:43:1",
@@ -4888,7 +4946,7 @@
       ]
     },
     {
-      "segment": 65,
+      "segment": 72,
       "time_from": 752.98,
       "time_to": 762.34,
       "ref_from": "40:43:14",
@@ -4933,7 +4991,7 @@
       ]
     },
     {
-      "segment": 66,
+      "segment": 73,
       "time_from": 765.47,
       "time_to": 772.51,
       "ref_from": "40:44:1",
@@ -4996,7 +5054,7 @@
       ]
     },
     {
-      "segment": 67,
+      "segment": 74,
       "time_from": 773.47,
       "time_to": 779.31,
       "ref_from": "40:44:9",
@@ -5035,7 +5093,7 @@
       ]
     },
     {
-      "segment": 68,
+      "segment": 75,
       "time_from": 780.03,
       "time_to": 784.03,
       "ref_from": "40:45:1",
@@ -5080,7 +5138,7 @@
       ]
     },
     {
-      "segment": 69,
+      "segment": 76,
       "time_from": 785.24,
       "time_to": 790.6,
       "ref_from": "40:45:6",
@@ -5125,7 +5183,7 @@
       ]
     },
     {
-      "segment": 70,
+      "segment": 77,
       "time_from": 794.89,
       "time_to": 808.57,
       "ref_from": "40:46:1",
@@ -5218,7 +5276,7 @@
       ]
     },
     {
-      "segment": 71,
+      "segment": 78,
       "time_from": 812.08,
       "time_to": 829.2,
       "ref_from": "40:47:1",
@@ -5360,7 +5418,7 @@
       ]
     },
     {
-      "segment": 72,
+      "segment": 80,
       "time_from": 830.965,
       "time_to": 845.365,
       "ref_from": "",
@@ -5374,7 +5432,7 @@
       "words": []
     },
     {
-      "segment": 73,
+      "segment": 81,
       "time_from": 845.55,
       "time_to": 856.03,
       "ref_from": "40:48:1",
@@ -5461,7 +5519,7 @@
       ]
     },
     {
-      "segment": 74,
+      "segment": 82,
       "time_from": 858.675,
       "time_to": 869.875,
       "ref_from": "40:49:1",
@@ -5554,7 +5612,7 @@
       ]
     },
     {
-      "segment": 75,
+      "segment": 83,
       "time_from": 872.14,
       "time_to": 881.1,
       "ref_from": "40:50:1",
@@ -5629,7 +5687,7 @@
       ]
     },
     {
-      "segment": 76,
+      "segment": 84,
       "time_from": 882.535,
       "time_to": 888.775,
       "ref_from": "40:50:11",
@@ -5759,7 +5817,7 @@
       ]
     },
     {
-      "segment": 77,
+      "segment": 86,
       "time_from": 890.466,
       "time_to": 903.346,
       "ref_from": "",
@@ -5773,7 +5831,7 @@
       "words": []
     },
     {
-      "segment": 78,
+      "segment": 87,
       "time_from": 903.57,
       "time_to": 913.25,
       "ref_from": "40:52:1",
@@ -5861,7 +5919,7 @@
       ]
     },
     {
-      "segment": 79,
+      "segment": 89,
       "time_from": 917.73,
       "time_to": 926.05,
       "ref_from": "40:53:2",
@@ -5924,7 +5982,7 @@
       ]
     },
     {
-      "segment": 80,
+      "segment": 90,
       "time_from": 926.45,
       "time_to": 930.85,
       "ref_from": "40:54:1",
@@ -5963,7 +6021,7 @@
       ]
     },
     {
-      "segment": 81,
+      "segment": 91,
       "time_from": 932.59,
       "time_to": 944.83,
       "ref_from": "40:55:1",
@@ -6050,7 +6108,7 @@
       ]
     },
     {
-      "segment": 82,
+      "segment": 92,
       "time_from": 947.815,
       "time_to": 962.775,
       "ref_from": "40:56:1",
@@ -6167,7 +6225,7 @@
       ]
     },
     {
-      "segment": 83,
+      "segment": 93,
       "time_from": 965.58,
       "time_to": 967.86,
       "ref_from": "40:56:18",
@@ -6194,7 +6252,7 @@
       ]
     },
     {
-      "segment": 84,
+      "segment": 94,
       "time_from": 968.94,
       "time_to": 972.54,
       "ref_from": "40:56:20",
@@ -6233,7 +6291,7 @@
       ]
     },
     {
-      "segment": 85,
+      "segment": 95,
       "time_from": 974.93,
       "time_to": 988.77,
       "ref_from": "40:57:1",
@@ -6320,7 +6378,7 @@
       ]
     },
     {
-      "segment": 86,
+      "segment": 96,
       "time_from": 989.0,
       "time_to": 1002.6,
       "ref_from": "40:58:1",
@@ -6413,7 +6471,7 @@
       ]
     },
     {
-      "segment": 87,
+      "segment": 97,
       "time_from": 1006.325,
       "time_to": 1016.645,
       "ref_from": "40:59:1",
@@ -6507,7 +6565,7 @@
       ]
     },
     {
-      "segment": 88,
+      "segment": 99,
       "time_from": 1020.27,
       "time_to": 1024.83,
       "ref_from": "40:60:1",
@@ -6552,7 +6610,7 @@
       ]
     },
     {
-      "segment": 89,
+      "segment": 100,
       "time_from": 1025.39,
       "time_to": 1034.27,
       "ref_from": "40:60:6",
@@ -6615,7 +6673,7 @@
       ]
     },
     {
-      "segment": 90,
+      "segment": 101,
       "time_from": 1037.04,
       "time_to": 1044.4,
       "ref_from": "40:61:1",
@@ -6684,7 +6742,7 @@
       ]
     },
     {
-      "segment": 91,
+      "segment": 102,
       "time_from": 1046.51,
       "time_to": 1056.59,
       "ref_from": "40:61:10",
@@ -6765,7 +6823,7 @@
       ]
     },
     {
-      "segment": 92,
+      "segment": 103,
       "time_from": 1059.99,
       "time_to": 1067.27,
       "ref_from": "40:62:1",
@@ -6840,7 +6898,7 @@
       ]
     },
     {
-      "segment": 93,
+      "segment": 104,
       "time_from": 1068.666,
       "time_to": 1072.066,
       "ref_from": "40:62:11",
@@ -6867,7 +6925,7 @@
       ]
     },
     {
-      "segment": 94,
+      "segment": 105,
       "time_from": 1072.986,
       "time_to": 1082.026,
       "ref_from": "40:63:1",
@@ -6924,7 +6982,7 @@
       ]
     },
     {
-      "segment": 95,
+      "segment": 106,
       "time_from": 1082.65,
       "time_to": 1102.01,
       "ref_from": "40:64:1",
@@ -7036,7 +7094,7 @@
       ]
     },
     {
-      "segment": 96,
+      "segment": 108,
       "time_from": 1102.2,
       "time_to": 1110.6,
       "ref_from": "40:64:15",
@@ -7093,7 +7151,7 @@
       ]
     },
     {
-      "segment": 97,
+      "segment": 109,
       "time_from": 1111.64,
       "time_to": 1118.36,
       "ref_from": "40:65:1",
@@ -7168,7 +7226,7 @@
       ]
     },
     {
-      "segment": 98,
+      "segment": 110,
       "time_from": 1120.905,
       "time_to": 1126.825,
       "ref_from": "40:65:11",
@@ -7207,7 +7265,7 @@
       ]
     },
     {
-      "segment": 99,
+      "segment": 111,
       "time_from": 1128.425,
       "time_to": 1148.05,
       "ref_from": "40:66:1",
@@ -7348,7 +7406,7 @@
       ]
     },
     {
-      "segment": 100,
+      "segment": 112,
       "time_from": 1148.33,
       "time_to": 1160.81,
       "ref_from": "40:67:1",
@@ -7429,7 +7487,7 @@
       ]
     },
     {
-      "segment": 101,
+      "segment": 113,
       "time_from": 1162.2,
       "time_to": 1168.92,
       "ref_from": "40:67:12",
@@ -7480,7 +7538,7 @@
       ]
     },
     {
-      "segment": 102,
+      "segment": 114,
       "time_from": 1170.91,
       "time_to": 1178.11,
       "ref_from": "40:67:15",
@@ -7513,7 +7571,7 @@
       ]
     },
     {
-      "segment": 103,
+      "segment": 115,
       "time_from": 1180.245,
       "time_to": 1195.685,
       "ref_from": "40:67:21",
@@ -7601,7 +7659,7 @@
       ]
     },
     {
-      "segment": 104,
+      "segment": 117,
       "time_from": 1195.9,
       "time_to": 1198.62,
       "ref_from": "40:68:1",
@@ -7640,7 +7698,7 @@
       ]
     },
     {
-      "segment": 105,
+      "segment": 118,
       "time_from": 1200.255,
       "time_to": 1208.095,
       "ref_from": "40:68:5",
@@ -7703,7 +7761,7 @@
       ]
     },
     {
-      "segment": 106,
+      "segment": 119,
       "time_from": 1210.427,
       "time_to": 1218.427,
       "ref_from": "40:69:1",
@@ -7778,7 +7836,7 @@
       ]
     },
     {
-      "segment": 107,
+      "segment": 120,
       "time_from": 1221.99,
       "time_to": 1230.47,
       "ref_from": "40:70:1",
@@ -7847,7 +7905,7 @@
       ]
     },
     {
-      "segment": 108,
+      "segment": 121,
       "time_from": 1231.67,
       "time_to": 1238.55,
       "ref_from": "40:71:1",
@@ -7910,7 +7968,7 @@
       ]
     },
     {
-      "segment": 109,
+      "segment": 122,
       "time_from": 1240.915,
       "time_to": 1247.715,
       "ref_from": "40:72:1",
@@ -7949,7 +8007,7 @@
       ]
     },
     {
-      "segment": 110,
+      "segment": 123,
       "time_from": 1247.82,
       "time_to": 1255.1,
       "ref_from": "40:73:1",
@@ -8024,7 +8082,7 @@
       ]
     },
     {
-      "segment": 111,
+      "segment": 124,
       "time_from": 1257.48,
       "time_to": 1270.6,
       "ref_from": "40:73:11",
@@ -8123,7 +8181,7 @@
       ]
     },
     {
-      "segment": 112,
+      "segment": 125,
       "time_from": 1273.42,
       "time_to": 1283.42,
       "ref_from": "40:74:1",
@@ -8204,7 +8262,7 @@
       ]
     },
     {
-      "segment": 113,
+      "segment": 126,
       "time_from": 1285.2,
       "time_to": 1291.16,
       "ref_from": "40:75:1",
@@ -8249,7 +8307,7 @@
       ]
     },
     {
-      "segment": 114,
+      "segment": 127,
       "time_from": 1291.84,
       "time_to": 1294.88,
       "ref_from": "40:75:6",
@@ -8282,7 +8340,7 @@
       ]
     },
     {
-      "segment": 115,
+      "segment": 128,
       "time_from": 1297.22,
       "time_to": 1312.82,
       "ref_from": "40:76:1",
@@ -8406,7 +8464,7 @@
       ]
     },
     {
-      "segment": 116,
+      "segment": 130,
       "time_from": 1316.39,
       "time_to": 1328.63,
       "ref_from": "40:77:3",
@@ -8506,7 +8564,7 @@
       ]
     },
     {
-      "segment": 117,
+      "segment": 132,
       "time_from": 1330.01,
       "time_to": 1337.53,
       "ref_from": "40:77:15",
@@ -8575,7 +8633,7 @@
       ]
     },
     {
-      "segment": 118,
+      "segment": 133,
       "time_from": 1338.49,
       "time_to": 1349.05,
       "ref_from": "40:77:24",
@@ -8644,7 +8702,7 @@
       ]
     },
     {
-      "segment": 119,
+      "segment": 134,
       "time_from": 1349.49,
       "time_to": 1358.69,
       "ref_from": "40:78:2",
@@ -8713,7 +8771,7 @@
       ]
     },
     {
-      "segment": 120,
+      "segment": 135,
       "time_from": 1358.805,
       "time_to": 1369.765,
       "ref_from": "40:79:1",
@@ -8800,7 +8858,7 @@
       ]
     },
     {
-      "segment": 121,
+      "segment": 136,
       "time_from": 1372.146,
       "time_to": 1380.786,
       "ref_from": "40:80:1",
@@ -8851,7 +8909,7 @@
       ]
     },
     {
-      "segment": 122,
+      "segment": 137,
       "time_from": 1380.94,
       "time_to": 1389.5,
       "ref_from": "40:81:1",
@@ -8932,7 +8990,7 @@
       ]
     },
     {
-      "segment": 123,
+      "segment": 138,
       "time_from": 1390.755,
       "time_to": 1405.635,
       "ref_from": "40:81:12",
@@ -9031,7 +9089,7 @@
       ]
     },
     {
-      "segment": 124,
+      "segment": 139,
       "time_from": 1405.93,
       "time_to": 1421.53,
       "ref_from": "40:82:1",
@@ -9136,7 +9194,7 @@
       ]
     },
     {
-      "segment": 125,
+      "segment": 140,
       "time_from": 1424.59,
       "time_to": 1438.75,
       "ref_from": "",
@@ -9150,7 +9208,7 @@
       "words": []
     },
     {
-      "segment": 126,
+      "segment": 141,
       "time_from": 1438.87,
       "time_to": 1455.11,
       "ref_from": "40:84:1",
@@ -9288,5 +9346,6 @@
       ]
     }
   ],
-  "gap_filled_words": 52
+  "gap_filled_words": 52,
+  "recovered_head_words": 7
 }

@@ -69,7 +69,29 @@
       "words": []
     },
     {
-      "segment": 3,
+      "time_from": 10.72,
+      "time_to": 11.44,
+      "ref_from": "103:1:1",
+      "ref_to": "103:1:1",
+      "matched_text": "وَالْعَصْرِ",
+      "confidence": 0.909,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "special_type": null,
+      "error": null,
+      "recovered_head": true,
+      "words": [
+        {
+          "word": "وَالْعَصْرِ",
+          "location": "103:1:1",
+          "start": 0.0,
+          "end": 0.72
+        }
+      ],
+      "segment": 3
+    },
+    {
+      "segment": 4,
       "time_from": 13.113,
       "time_to": 17.673,
       "ref_from": "103:2:1",
@@ -108,7 +130,7 @@
       ]
     },
     {
-      "segment": 4,
+      "segment": 5,
       "time_from": 18.863,
       "time_to": 28.223,
       "ref_from": "103:3:1",
@@ -177,7 +199,7 @@
       ]
     },
     {
-      "segment": 5,
+      "segment": 6,
       "time_from": 28.699,
       "time_to": 28.779,
       "ref_from": "",
@@ -191,7 +213,7 @@
       "words": []
     },
     {
-      "segment": 6,
+      "segment": 7,
       "time_from": 29.878,
       "time_to": 29.958,
       "ref_from": "",
@@ -204,5 +226,6 @@
       "error": "Low confidence (0%)",
       "words": []
     }
-  ]
+  ],
+  "recovered_head_words": 1
 }
