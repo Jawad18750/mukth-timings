@@ -11795,32 +11795,203 @@
       ]
     },
     {
-      "segment": 154,
-      "time_from": 2136.248,
-      "time_to": 2144.648,
-      "ref_from": "",
-      "ref_to": "",
-      "matched_text": "",
-      "confidence": 0.0,
-      "has_missing_words": false,
-      "has_repeated_words": false,
-      "special_type": null,
-      "error": "Low confidence (0%)",
-      "words": []
-    },
-    {
-      "segment": 155,
-      "time_from": 2145.258,
-      "time_to": 2161.258,
-      "ref_from": "",
-      "ref_to": "",
-      "matched_text": "",
-      "confidence": 0.0,
-      "has_missing_words": false,
-      "has_repeated_words": false,
-      "special_type": null,
-      "error": "Low confidence (0%)",
-      "words": []
+      "ref_from": "4:99:2",
+      "ref_to": "4:99:32",
+      "time_from": 2136.0,
+      "time_to": 2162.503,
+      "confidence": 0.012,
+      "matched_text": "وَمَنْ يُّهَاجِرْ فِے سَبِيلِ اِ۬للَّهِ يَجِدْ فِے اِ۬لْأَرْضِ مُرَٰغَماٗ كَثِيراٗ وَسَعَةٗۖ وَمَنْ يَّخْرُجْ مِنۢ بَيْتِهِۦ مُهَاجِراً إِلَى اَ۬للَّهِ وَرَسُولِهِۦ ثُمَّ يُدْرِكْهُ اُ۬لْمَوْتُ فَقَدْ وَقَعَ أَجْرُهُۥ عَلَى اَ۬للَّهِۖ وَكَانَ اَ۬للَّهُ غَفُوراٗ رَّحِيماٗۖ",
+      "filled_gap": true,
+      "fill_check": "verified",
+      "fill_offset": 0.104,
+      "words": [
+        {
+          "word": "وَمَنْ",
+          "location": "4:99:2",
+          "start": 0.24,
+          "end": 0.32
+        },
+        {
+          "word": "يُّهَاجِرْ",
+          "location": "4:99:3",
+          "start": 1.04,
+          "end": 1.68
+        },
+        {
+          "word": "فِے",
+          "location": "4:99:4",
+          "start": 2.08,
+          "end": 2.16
+        },
+        {
+          "word": "سَبِيلِ",
+          "location": "4:99:5",
+          "start": 2.32,
+          "end": 2.4
+        },
+        {
+          "word": "اِ۬للَّهِ",
+          "location": "4:99:6",
+          "start": 3.12,
+          "end": 3.2
+        },
+        {
+          "word": "يَجِدْ",
+          "location": "4:99:7",
+          "start": 3.6,
+          "end": 3.92
+        },
+        {
+          "word": "فِے",
+          "location": "4:99:8",
+          "start": 4.32,
+          "end": 4.4
+        },
+        {
+          "word": "اِ۬لْأَرْضِ",
+          "location": "4:99:9",
+          "start": 4.56,
+          "end": 4.64
+        },
+        {
+          "word": "مُرَٰغَماٗ",
+          "location": "4:99:10",
+          "start": 5.2,
+          "end": 6.0
+        },
+        {
+          "word": "كَثِيراٗ",
+          "location": "4:99:11",
+          "start": 6.72,
+          "end": 7.52
+        },
+        {
+          "word": "وَسَعَةٗۖ",
+          "location": "4:99:12",
+          "start": 7.76,
+          "end": 8.56
+        },
+        {
+          "word": "وَمَنْ",
+          "location": "4:99:13",
+          "start": 9.2,
+          "end": 9.28
+        },
+        {
+          "word": "يَّخْرُجْ",
+          "location": "4:99:14",
+          "start": 9.84,
+          "end": 10.08
+        },
+        {
+          "word": "مِنۢ",
+          "location": "4:99:15",
+          "start": 10.72,
+          "end": 10.8
+        },
+        {
+          "word": "بَيْتِهِۦ",
+          "location": "4:99:16",
+          "start": 11.04,
+          "end": 11.76
+        },
+        {
+          "word": "مُهَاجِراً",
+          "location": "4:99:17",
+          "start": 11.92,
+          "end": 12.96
+        },
+        {
+          "word": "إِلَى",
+          "location": "4:99:18",
+          "start": 13.12,
+          "end": 13.2
+        },
+        {
+          "word": "اَ۬للَّهِ",
+          "location": "4:99:19",
+          "start": 13.6,
+          "end": 13.68
+        },
+        {
+          "word": "وَرَسُولِهِۦ",
+          "location": "4:99:20",
+          "start": 14.08,
+          "end": 15.12
+        },
+        {
+          "word": "ثُمَّ",
+          "location": "4:99:21",
+          "start": 15.44,
+          "end": 15.52
+        },
+        {
+          "word": "يُدْرِكْهُ",
+          "location": "4:99:22",
+          "start": 16.72,
+          "end": 17.44
+        },
+        {
+          "word": "اُ۬لْمَوْتُ",
+          "location": "4:99:23",
+          "start": 17.6,
+          "end": 17.92
+        },
+        {
+          "word": "فَقَدْ",
+          "location": "4:99:24",
+          "start": 18.24,
+          "end": 18.32
+        },
+        {
+          "word": "وَقَعَ",
+          "location": "4:99:25",
+          "start": 18.96,
+          "end": 19.28
+        },
+        {
+          "word": "أَجْرُهُۥ",
+          "location": "4:99:26",
+          "start": 19.36,
+          "end": 20.08
+        },
+        {
+          "word": "عَلَى",
+          "location": "4:99:27",
+          "start": 20.32,
+          "end": 20.4
+        },
+        {
+          "word": "اَ۬للَّهِۖ",
+          "location": "4:99:28",
+          "start": 20.8,
+          "end": 20.88
+        },
+        {
+          "word": "وَكَانَ",
+          "location": "4:99:29",
+          "start": 22.08,
+          "end": 22.16
+        },
+        {
+          "word": "اَ۬للَّهُ",
+          "location": "4:99:30",
+          "start": 22.96,
+          "end": 23.04
+        },
+        {
+          "word": "غَفُوراٗ",
+          "location": "4:99:31",
+          "start": 23.52,
+          "end": 24.32
+        },
+        {
+          "word": "رَّحِيماٗۖ",
+          "location": "4:99:32",
+          "start": 24.64,
+          "end": 25.12
+        }
+      ]
     },
     {
       "segment": 156,
@@ -22766,5 +22937,5 @@
       ]
     }
   ],
-  "gap_filled_words": 34
+  "gap_filled_words": 65
 }
